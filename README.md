@@ -8,6 +8,12 @@ Direito, GRC e segurança ofensiva. Aqui ficam casos reais (anonimizados) e writ
 | --- | --- | --- |
 | Dez/2026 | [Restauração de acesso remoto (RDP) após troca de modem](casos/2026-12-restauracao-rdp/README.md) | NAT / port forwarding, reconhecimento de rede, DDNS, risco LGPD |
 
+## Labs
+
+| Data | Lab | Competências |
+| --- | --- | --- |
+| Out/2026 | [Lab 01: laboratório virtualizado para estudo de cybersecurity](labs/2026-mentoria-01-ambiente-de-laboratorio/README.md) | Virtualização (VMware), Kali, Debian, Windows, modos de rede, troubleshooting |
+
 ## Sobre os registros
 
 Todos os casos são anonimizados: nomes de clientes, IPs públicos, hostnames e usuários são omitidos para não expor nenhuma rede.
