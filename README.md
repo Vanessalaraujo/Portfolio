@@ -13,6 +13,7 @@ Direito, GRC e segurança ofensiva. Aqui ficam casos reais (anonimizados) e writ
 | Data | Lab | Competências |
 | --- | --- | --- |
 | Out/2026 | [Lab 01: laboratório virtualizado para estudo de cybersecurity](labs/2026-mentoria-01-ambiente-de-laboratorio/README.md) | Virtualização (VMware), Kali, Debian, Windows, modos de rede, troubleshooting |
+| Dez/2026 | [Lab 02: shells de acesso remoto com netcat entre Kali e Windows](labs/2026-mentoria-02-shells-de-acesso/README.md) | Reverse e bind shell, netcat, transferência via HTTP, firewall Windows (ICMP), risco de tráfego de saída, art. 154-A |
 
 ## Sobre os registros
 
