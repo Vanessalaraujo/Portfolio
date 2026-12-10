@@ -39,7 +39,7 @@ Usei a imagem de máquina virtual pronta, distribuída pelo próprio projeto Kal
 
 ![ip a no Kali, com as duas interfaces](img/03-kali-ip.png)
 
-A saída confirma as duas placas: `eth0` com 192.168.1.13, na rede local (bridged), e `eth1` com 192.168.232.136, na rede isolada criada pelo VMware (host-only). Os endereços MAC começam com `00:0c:29`, prefixo reservado ao VMware.
+A saída confirma as duas placas: `eth0` com `<IP-do-Kali>`, na rede local (bridged), e `eth1` com `<IP-host-only-do-Kali>`, na rede isolada criada pelo VMware (host-only). Os endereços MAC começam com `00:0c:29`, prefixo reservado ao VMware.
 
 ### 3. Debian
 
@@ -59,7 +59,7 @@ ping -c 4 <IP da máquina de destino>
 
 ![Ping do Kali para o Debian](img/04-ping.png)
 
-Do Kali (192.168.1.13) para o Debian (192.168.1.4), pela rede bridged: 17 pacotes enviados, 17 recebidos, 0% de perda e tempo médio de 1,03 ms. O TTL 64 nas respostas é o valor inicial típico de sistemas Linux, coerente com o Debian do outro lado.
+Do Kali (`<IP-do-Kali>`) para o Debian (`<IP-do-Debian>`), pela rede bridged: 17 pacotes enviados, 17 recebidos, 0% de perda e tempo médio de 1,03 ms. O TTL 64 nas respostas é o valor inicial típico de sistemas Linux, coerente com o Debian do outro lado.
 
 ## Problemas e solução
 
